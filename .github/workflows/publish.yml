@@ -22,7 +22,7 @@ permissions:
 
 jobs:
   publish-npm:
-    runs-on: namespace-profile-bmc
+    runs-on: namespace-profile-bmc-batch
     steps:
       - uses: actions/checkout@v4
 
