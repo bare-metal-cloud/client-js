@@ -7,7 +7,7 @@ name: publish
 # Auth model: npm credential via the NPM_TOKEN secret (automation token for
 # the bare-metal-cloud npm org). npm's OIDC trusted publishing would remove
 # the token, but it only works on GitHub-hosted runners and this org runs
-# everything on its own fleet (namespace-profile-bmc) — so the workflow
+# everything on its own fleet (namespace-profile-bmc-batch) — so the workflow
 # still attempts OIDC first and falls back to the token. If npm ever
 # supports self-hosted runners for OIDC, the fleet job starts publishing
 # token-free automatically.
