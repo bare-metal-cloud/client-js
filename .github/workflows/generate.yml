@@ -29,7 +29,7 @@ permissions:
 
 jobs:
   watch-released-tag:
-    runs-on: namespace-profile-bmc
+    runs-on: namespace-profile-bmc-batch
     steps:
       - uses: actions/checkout@v4
 
